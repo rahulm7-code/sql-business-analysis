@@ -1,0 +1,21 @@
+# Raw source data
+data/raw/
+*.zip
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local secrets / credentials
+.env
+.env.*
+.kaggle/
+kaggle.json
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,8 @@
+erDiagram
+    CUSTOMERS ||--|| ORDERS : "customer_id"
+    ORDERS ||--o{ ORDER_ITEMS : "order_id"
+    ORDERS ||--o{ PAYMENTS : "order_id"
+    ORDERS ||--o{ REVIEWS : "order_id"
+    PRODUCTS ||--o{ ORDER_ITEMS : "product_id"
+    SELLERS ||--o{ ORDER_ITEMS : "seller_id"
+    CATEGORY_TRANSLATION ||--o{ PRODUCTS : "product_category_name"
